@@ -56,8 +56,8 @@ book-recommender/
 │
 ├── app.py                  # Streamlit application (home page)
 ├── pages/
-│   ├── 1_Popular_Books.py   # Top 50 popular books
-│   └── 2_Recommend.py       # Book recommendations
+│   ├── 1_Top_50_Books.py                  # Top 50 popular books
+│   └── 2_Book_Recommender_System.py       # Book recommendations
 ├── models/
 │   ├── books.pkl           # Book details
 │   ├── popular.pkl         # Top 50 popular books
